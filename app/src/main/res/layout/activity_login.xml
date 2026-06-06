@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@color/purple_light">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PrintXpress" android:textSize="32sp" android:textStyle="bold" android:textColor="@color/purple_primary" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Login to continue" android:layout_marginBottom="24dp" />
+    <EditText android:id="@+id/edtEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Email" android:inputType="textEmailAddress" />
+    <EditText android:id="@+id/edtPassword" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Password" android:inputType="textPassword" />
+    <Button android:id="@+id/btnLogin" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Login" />
+    <TextView android:id="@+id/txtRegisterLink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Create new account" android:textColor="@color/purple_primary" android:padding="16dp" />
+</LinearLayout>

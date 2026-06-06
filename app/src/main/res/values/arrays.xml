@@ -1,0 +1,18 @@
+<resources>
+    <string-array name="paper_types">
+        <item>Standard Paper</item>
+        <item>Glossy Paper</item>
+        <item>Matte Paper</item>
+        <item>Premium Card</item>
+    </string-array>
+    <string-array name="print_sizes">
+        <item>A5</item>
+        <item>A4</item>
+        <item>A3</item>
+        <item>Custom Size</item>
+    </string-array>
+    <string-array name="delivery_options">
+        <item>Pickup</item>
+        <item>Delivery</item>
+    </string-array>
+</resources>

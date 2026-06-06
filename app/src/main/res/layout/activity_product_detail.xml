@@ -1,0 +1,14 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/purple_light">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/txtProductName" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/purple_primary" />
+        <TextView android:id="@+id/txtProductDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" />
+        <TextView android:id="@+id/txtProductPrice" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="bold" />
+        <EditText android:id="@+id/edtQuantity" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Quantity" android:inputType="number" />
+        <Spinner android:id="@+id/spnPaperType" android:layout_width="match_parent" android:layout_height="wrap_content" android:entries="@array/paper_types" />
+        <Spinner android:id="@+id/spnSize" android:layout_width="match_parent" android:layout_height="wrap_content" android:entries="@array/print_sizes" />
+        <EditText android:id="@+id/edtCustomText" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Custom text / instructions" />
+        <Spinner android:id="@+id/spnDelivery" android:layout_width="match_parent" android:layout_height="wrap_content" android:entries="@array/delivery_options" />
+        <EditText android:id="@+id/edtAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Delivery address" />
+        <Button android:id="@+id/btnPlaceOrder" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Place Order" />
+    </LinearLayout>
+</ScrollView>

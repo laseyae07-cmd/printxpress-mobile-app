@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:layout_margin="8dp" android:background="@drawable/card_bg">
+    <TextView android:id="@+id/txtProductName" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="20sp" android:textStyle="bold" android:textColor="@color/black" />
+    <TextView android:id="@+id/txtProductCategory" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/gray" />
+    <TextView android:id="@+id/txtProductPrice" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="bold" android:textColor="@color/purple_primary" />
+</LinearLayout>
